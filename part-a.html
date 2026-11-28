@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>תרגיל JavaScript 1 - חלק א׳</title>
+ 
+ 
+
+
+<script>
+    // א1
+  const fullName="avigail avraham", city="bne-brak",isStudent=false
+   let age=18
+   console.log(`my name is  ${fullName} i live in ${city} i am ${age++} years old`)
+   //א2
+   console.log(typeof null)//object
+   console.log(typeof undefined)//undefined
+   console.log(typeof true)//boolean
+   console.log(typeof "שלום")//string
+   console.log(typeof 3.14)//number
+   console.log(typeof 42)//number
+console.log("5" * "2")//10
+console.log("5" - 3)//2
+console.log("5" + 3)//53
+console.log(7 / 2)//3.5
+//א3
+console.log(5 == "5");//t
+console.log(5 === "5");//f
+console.log(0 == false);//t
+console.log(0 === false);//f
+console.log(null == undefined);//t
+console.log(null === undefined);//f
+console.log(NaN === NaN);//f
+console.log("a" === "a");//t
+// עדיף להשתמש ב-=== ולא ב-== כי === משווה ערך וטיפוס יחד ללא המרות טיפוסים מפתיעות.
+console.log(Boolean(-1))
+console.log(Boolean("false"))
+console.log(Boolean(undefined))
+console.log(Boolean(null))
+console.log(Boolean([]))
+console.log(Boolean("0"))
+console.log(Boolean(""))
+console.log(Boolean(0))
+
+
+
+  </script>
+</head>
+<body>
+  <h1>חלק א׳</h1>
+  <p>פתחי את הקונסולה (F12) כדי לראות את התוצאות.</p>
+</body>
+</html>
